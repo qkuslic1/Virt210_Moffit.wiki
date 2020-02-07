@@ -35,7 +35,14 @@
 
 *Note*
 Music systems are a Time- Critical feature requiring the same time-critical project standards as any other time-critical feature (e.g. high-frequency input processing).
-- Higher and more consistant frame-rate always results in better accuracy. Likewise, major threading hitches will result in latent or buggy responsiveness.
+- Higher and more consistent frame-rate always results in better accuracy. Likewise, major threading hitches will result in latent or buggy responsiveness.
+- Project must keep a high and consistent frame rate, so if game gets glitchy than audio does too.
+*Note*
+there is an audio sub forum if audio engine is not already installed
+
+
+
+
 
 
 
