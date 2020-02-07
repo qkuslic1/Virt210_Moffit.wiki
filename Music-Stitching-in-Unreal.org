@@ -6,7 +6,27 @@
 - Crates logic that can drive decisions or breed emotion and immersion.
 *Challenges*
 - Game thread update tick doesn't adhere to our musical timing, it syncs to video frame rate.
-- Music clip could end between two clip updates 
+- Music clip could end between two clip updates
+*Previous Approaches*
+- Create music that is forgiving in its tempo 
+- Create flexible level events to prevent jarring changes
+- Not applicable to all cases
+*Kite Music*
+- Linear music originally composed for a trailer or animated short.
+- Editing loops out of a continuous file meant no forgiving tails. Have to mask the gaps somehow.
+- Made a new arrangement of the piece, but had to slice the tail off of the end of the MP3 clip
+*New Unreal Audio Engine*
+- Native rendering means we know more about the sound as it plays.
+- We can get a delegate in blueprints and get a playback percentage
+- Even though the tick execution may be late, we know when and can start the clip when the new one should play.
+- Leaving a little of the next clip at the end along with a crossfade creates a margin of error
+*Leaving a Loop* 
+- With a loop we are always somewhere inside the looped file so we just transition immediately 
+- This could be improved to support multiple exit destinations based on where we exit the loop.
+
+
+
+
 
 
 
