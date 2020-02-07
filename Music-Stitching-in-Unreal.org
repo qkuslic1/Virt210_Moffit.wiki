@@ -23,6 +23,23 @@
 *Leaving a Loop* 
 - With a loop we are always somewhere inside the looped file so we just transition immediately 
 - This could be improved to support multiple exit destinations based on where we exit the loop.
+*Generalize Systems*
+- Crate broad systems to flesh out internal tools.
+- Not having to reinvent the wheel allows you spend more time on the details of you project while also making a valuable investment to your custom tech.
+
+*Ambient Exploration Example* 
+- Use additive layers for music intensity
+- Keep integration in mind.
+- Create an adaptive system to fit different audio into a system.
+- Might be useful to investigate for *Moffit Exp* to create triggerable music events.
+
+*Note*
+Music systems are a Time- Critical feature requiring the same time-critical project standards as any other time-critical feature (e.g. high-frequency input processing).
+- Higher and more consistant frame-rate always results in better accuracy. Likewise, major threading hitches will result in latent or buggy responsiveness.
+
+
+
+
 
 
 
