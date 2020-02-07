@@ -1,0 +1,12 @@
+*Music stitching*
+
+- A music stitching system essentially links multiple files sequentially, giving the illusion of continuous music.
+*Dynamic Music *
+- Stitching techniques allow the benefits of traditional music production and composition and the power of dynamic game logic to create a responsive experience.
+- Crates logic that can drive decisions or breed emotion and immersion.
+*Challenges*
+- Game thread update tick doesn't adhere to our musical timing, it syncs to video frame rate.
+- Music clip could end between two clip updates 
+
+
+
