@@ -7,3 +7,4 @@ Oh, Quixel Suite was disbanded in 2018 and turned into Quixel Mixer
 Oh, cool. We can't download Mixer if we're not an administrator 
 
 Shit.
+
